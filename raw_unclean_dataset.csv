@@ -1,0 +1,12 @@
+Date,Sales,Region,Product_ID,Discount%,Customer_Email
+2025-01-15,100,north,A100,10%,alice@example.com
+15/02/2025,200.5,South ,A100,5%,bob@example
+2025-03-01,N/A,east,B200,0,charlie@example.com
+2025/04/01,350,West,C300,15%,dave@@example.com
+2025-04-01,350,West,C300,,eve@example.com
+2025-05-20,400,North,D400,20%,frank@example.com
+2025-06-10,-50,south,E500,five%,
+2025-07-05,5000,EAST,F600,25%,hank@example.com
+2025-07-05,5000,EAST,F600,25%,hank@example.com
+2025-08-01,abc,,G700,30%,ivy@example.com
+2025-01-15,100,north,A100,10%,alice@example.com
